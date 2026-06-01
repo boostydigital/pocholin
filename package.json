@@ -1,0 +1,16 @@
+{
+  "name": "agente-chat-pocholin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "migrate": "node --env-file=.env.local scripts/migrate.mjs",
+    "user:master": "node --env-file=.env.local scripts/create-master-user.mjs",
+    "memory:setup": "node --env-file=.env.local scripts/setup-memory-stores.mjs",
+    "agent:setup": "node --env-file=.env.local scripts/setup-cma-agent.mjs",
+    "kommo:sync": "node --env-file=.env.local scripts/save-kommo-credentials.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.95.1"
+  }
+}

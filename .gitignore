@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.env
+.env.local
+.env*.local
+*.log
+.DS_Store
+supabase/.branches/
+supabase/.temp/
+dist/
+.turbo/
+pnpm-debug.log*
